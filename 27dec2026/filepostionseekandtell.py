@@ -1,5 +1,5 @@
-with open("demo.txt","w")as f:
-    f.write("python")
+with open("demo.text","w")as f:
+    f.write("PYTHON")
     f.flush()
 with open("demo.text")as f:
     print(f.read(3))
