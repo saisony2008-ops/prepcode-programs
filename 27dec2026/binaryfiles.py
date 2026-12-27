@@ -1,3 +1,7 @@
 with open("data.bin","wb")as f:
-    f.wtite(b"ABC")
-with open()    
+    f.write(b"ABC")
+with open("data.bin","rb")as f:
+    data =f.read()
+print(data)
+print(data.decode("utf-8"))    
+
